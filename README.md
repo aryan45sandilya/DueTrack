@@ -121,3 +121,7 @@ The tests cover financial rules, API validation, user isolation, duplicate detec
 - Statement extraction, full EMI schedules, background reminders and reconciliation are not implemented.
 - Email verification, password reset, data export/deletion and production security work are still needed.
 - Simulation records do not move money or mark a real bill as paid.
+
+## Walkthrough and local checks
+
+The payment flow records simulations. The verification guide covers isolation and retries. See the [code walkthrough](docs/payment-simulation.md) and [local verification guide](docs/payment-simulation-checks.md).
